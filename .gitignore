@@ -1,0 +1,27 @@
+# OS & editors
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs & temp
+*.log
+.temp
+.tmp
+
+# Dependencies & build outputs
+node_modules/
+dist/
+build/
+coverage/
