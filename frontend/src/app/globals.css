@@ -46,6 +46,24 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+
+  /* Breakpoints */
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1400px;
+  /* Fuentes */
+  --font-oswald: var(--font-oswald);
+  --font-roboto: var(--font-roboto);
+  /* Imágenes de fondo (generan bg-hero y bg-membership) */
+  --background-image-hero: url("/assets/img/hero/bg.png");
+  --background-image-membership: url("/assets/img/membership/bg.png");
+  /* Colores de la web */
+  --color-gym-primary: #333333;
+  --color-gym-primary-100: #484848;
+  --color-gym-primary-200: #151515;
+  --color-gym-primary-300: #111111;
+  --color-gym-accent: #d4000d;
 }
 
 :root {
@@ -117,14 +135,49 @@
   --sidebar-ring: oklch(0.556 0 0);
 }
 
+@utility container {
+  margin-inline: auto;
+  padding-inline: 15px;
+}
 @layer base {
   * {
     @apply border-border outline-ring/50;
   }
-  body {
-    @apply bg-background text-foreground;
-  }
+
   html {
-    @apply font-sans;
+    @apply font-sans scroll-smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-roboto;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-oswald font-bold uppercase;
+  }
+
+  .h1 {
+    @apply text-white text-7xl lg:text-[128px] tracking-[-3px];
+  }
+
+  .h2 {
+    @apply text-[36px];
+  }
+
+  .h3 {
+    @apply text-[32px];
+  }
+
+  .h4 {
+    @apply text-[26px];
+  }
+
+  .h5 {
+    @apply text-[22px];
   }
 }
